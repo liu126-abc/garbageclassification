@@ -195,7 +195,7 @@ export default {
           // 解析识别结果
           this.result = {
             garbageType: data.garbageType || data.category,
-            confidence: parseFloat(data.score || data.confidence) || 0,
+            confidence: (parseFloat(data.score || data.confidence) || 0) * 100, // 转换为百分比数值 (0-100)
             suggestion: data.suggestion,
             description: data.description
           }

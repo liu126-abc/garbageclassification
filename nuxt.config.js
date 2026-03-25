@@ -45,6 +45,7 @@ export default {
   axios: {
     // Workaround to avoid enforcing hard-coded localhost:3000: https://github.com/nuxt-community/axios-module/issues/308
     baseURL: 'http://localhost:8080/',
+    withCredentials: true, // 允许携带凭证（cookie）
   },
 
   // Build Configuration: https://go.nuxtjs.dev/config-build
